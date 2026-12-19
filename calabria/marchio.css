@@ -224,3 +224,14 @@ img[alt*="tavolo della Consulta alla Cittadella"] {
 }
 /* Home, prima scheda da mobile: Orlandino Greco al centro della foto del direttivo. */
 @media (max-width: 1024px) { [class*="gallery_slide"] img[alt^="Il direttivo della Consulta regionale"] { object-position: 36% 50% !important; } }
+
+/* Sezioni con filmato a tutto schermo (home: comunità; la Consulta: plenaria).
+   Se il telefono non avvia il video da solo (Risparmio energetico, Dati ridotti, iPhone),
+   resta la prima immagine del filmato: mai un riquadro bianco con il titolo bianco sopra. */
+.mediaBanner_root__iR8_Z { background: #141414; isolation: isolate; }
+.mediaBanner_video__SM94J { background: #141414 center / cover no-repeat; }
+.mediaBanner_root__iR8_Z video { background: transparent !important; }
+.mediaBanner_video__SM94J:has(video[src*="comunita-mobile"]) { background-image: url(/calabria/video/comunita-mobile.jpg); }
+.mediaBanner_video__SM94J:has(video[src*="comunita-desktop"]) { background-image: url(/calabria/video/comunita-desktop.jpg); }
+.mediaBanner_video__SM94J:has(video[src*="plenaria-mobile"]) { background-image: url(/calabria/video/plenaria-mobile.jpg); }
+.mediaBanner_video__SM94J:has(video[src*="plenaria-desktop"]) { background-image: url(/calabria/video/plenaria-desktop.jpg); }
