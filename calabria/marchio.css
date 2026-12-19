@@ -217,3 +217,10 @@ section[id^="scena-ia-"] [class*="mediaBanner_heading__"] {
     gap: 0;
   }
 }
+
+/* Foto del tavolo della plenaria (plenaria-1): quando la casella è più stretta della foto, al centro resta Orlandino Greco. */
+img[alt*="tavolo della Consulta alla Cittadella"] {
+  object-position: 39% 50% !important;
+}
+/* Home, prima scheda da mobile: Orlandino Greco al centro della foto del direttivo. */
+@media (max-width: 1024px) { [class*="gallery_slide"] img[alt^="Il direttivo della Consulta regionale"] { object-position: 36% 50% !important; } }
